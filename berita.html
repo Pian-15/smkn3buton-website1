@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMKN 3 BUTON | Berita dan Kegiatan</title> 
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding-top: 20px;
+        }
+        .news-card {
+            background: var(--white);
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            text-decoration: none; /* Untuk membuat card bisa diklik */
+            display: block;
+        }
+        .news-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+        .news-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 3px solid var(--soft-gold);
+        }
+        .news-content {
+            padding: 20px;
+        }
+        .news-date {
+            font-size: 0.8em;
+            color: #999;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+        .news-content h4 {
+            color: var(--navy-blue);
+            margin: 0 0 10px 0;
+            font-size: 1.2em;
+        }
+        .news-content p {
+            font-size: 0.9em;
+            color: var(--dark-text);
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+    </style>
+    </head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                 <img src="logo.png" alt="Logo SMKN 3 BUTON" class="school-logo">
+                <h1>SMKN 3 BUTON</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Beranda</a></li>
+                    <li><a href="profil_data.html" class="active">Profil</a></li>
+                    <li><a href="jurusan.html" clas="aktive">Jurusan</a></li>
+                    <li><a href="berita.html" clas="aktive">Berita</a></li>
+                    <li><a href="galeri.html" clas="aktive">Galery</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                    <li><a href="ppdb.html" class="cta-nav">PPDB 2025 <i class="fas fa-arrow-right"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <section id="berita" class="detail-page">
+        <div class="container">
+            
+            <div class="section-header">
+                <h2><span>Berita</span> & Kegiatan Sekolah</h2> 
+                <p>Informasi terbaru mengenai prestasi, kegiatan, dan pengumuman penting SMKN 3 Buton.</p> 
+            </div>
+            
+            <div class="news-grid">
+
+                <a href="detail_berita_1.html" class="news-card">
+                    <img src="placeholder-foto-1.jpg" alt="Kegiatan Siswa TKJ">
+                    <div class="news-content">
+                        <div class="news-date">25 September 2025</div>
+                        <h4>Pelatihan Cyber Security untuk Siswa TKJ Angkatan Baru</h4>
+                        <p>Siswa Teknik Komputer dan Jaringan mengikuti workshop intensif tentang keamanan siber dasar dan jaringan...</p>
+                    </div>
+                </a>
+
+                <a href="detail_berita_2.html" class="news-card">
+                    <img src="placeholder-foto-2.jpg" alt="Panen Ikan Perikanan">
+                    <div class="news-content">
+                        <div class="news-date">10 September 2025</div>
+                        <h4>Panen Raya Ikan Nila, Bukti Keberhasilan Budidaya Perikanan</h4>
+                        <p>Jurusan Budidaya Perikanan berhasil melakukan panen ikan nila dengan hasil yang melimpah dan berkualitas ekspor.</p>
+                    </div>
+                </a>
+
+                <a href="detail_berita_3.html" class="news-card">
+                    <img src="placeholder-foto-3.jpg" alt="Lomba Burung Unggas">
+                    <div class="news-content">
+                        <div class="news-date">01 September 2025</div>
+                        <h4>SMKN 3 Buton Juara Lomba Inovasi Pakan Ternak Unggas Se-Kabupaten</h4>
+                        <p>Inovasi pakan berbasis bahan lokal mengantarkan Agribisnis Ternak Unggas meraih juara pertama...</p>
+                    </div>
+                </a>
+                
+                <a href="detail_berita_4.html" class="news-card">
+                    <img src="placeholder-foto-4.jpg" alt="Pengumuman PPDB">
+                    <div class="news-content">
+                        <div class="news-date">20 Agustus 2025</div>
+                        <h4>Pengumuman Resmi Hasil Seleksi PPDB Gelombang Kedua Tahun 2025</h4>
+                        <p>Calon siswa yang lulus wajib melakukan daftar ulang pada tanggal yang telah ditentukan...</p>
+                    </div>
+                </a>
+
+            </div>
+
+            </div>
+    </section>
+    
+    <footer id="kontak">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>SMKN 3 BUTON</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Jln. Kutilang No. 14, Mulya Jaya, Lasalimu Selatan, Buton.</p>
+                    <p><i class="fas fa-envelope"></i> info@smkn3buton.sch.id</p>
+                    <p><i class="fas fa-phone"></i> (Nomor Telepon Sekolah)</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Tautan Penting</h4>
+                    <ul>
+                        <li><a href="ppdb.html">PPDB Online</a></li>
+                        <li><a href="visimisi.html">Visi & Misi</a></li>
+                        <li><a href="struktur.html">Struktur Organisasi</a></li>
+                        <li><a href="peta.html">Peta Lokasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 SMKN 3 Buton. Dibuat dengan Semangat Kejuruan.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

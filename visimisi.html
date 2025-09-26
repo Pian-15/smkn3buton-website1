@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMKN 3 BUTON | Sekolah Kejuruan Masa Depan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                 <img src="logo.png" alt="Logo SMKN 3 BUTON" class="school-logo">
+                <h1>SMKN 3 BUTON</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Beranda</a></li>
+                    <li><a href="profil_data.html" class="active">Profil</a></li>
+                    <li><a href="jurusan.html" clas="aktive">Jurusan</a></li>
+                    <li><a href="berita.html" clas="aktive">Berita</a></li>
+                    <li><a href="galeri.html" clas="aktive">Galery</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                    <li><a href="ppdb.html" class="cta-nav">PPDB 2025 <i class="fas fa-arrow-right"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+<section id="main-content" class="detail-page">
+        <div class="container">
+            
+            <div class="section-header">
+                <h2><span>Visi</span> dan Misi Sekolah</h2>
+                <p>Tujuan dan landasan utama SMKN 3 Buton dalam mencetak lulusan yang kompeten.</p>
+            </div>
+            
+            <div class="page-content">
+                
+                <h3 class="gold-heading">Visi</h3>
+                <blockquote class="visi-quote">
+                    "Terwujudnya sumber daya manusia yang terampil, mandiri, dan unggul dalam prestasi serta luhur dalam budi pekerti."
+                </blockquote>
+
+                <h3 class="gold-heading">Misi</h3>
+                <ol class="misi-list">
+                    <li>Menyelenggarakan seluruh proses pembelajaran berbasis ICT dan CTL.</li>
+                    <li>Menyelenggarakan pendidikan dan pelatihan bagi guru dan karyawan secara berkelanjutan.</li>
+                    <li>Mengimplementasikan salam, senyum, sapa, sopan, dan santun dalam proses pembelajaran.</li>
+                    <li>Menegakkan disiplin sesuai peraturan yang berlaku dalam proses pembelajaran.</li>
+                    <li>Menjalin kerjasama dengan dunia usaha dan dunia industri (DU/DI) yang relevan.</li>
+                </ol>
+
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="kontak">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>SMKN 3 BUTON</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Jln. Kutilang No. 14, Mulya Jaya, Lasalimu Selatan, Buton.</p>
+                    <p><i class="fas fa-envelope"></i> smkn3buton@gmail.com</p>
+                    <p><i class="fas fa-phone"></i> (Nomor Telepon Sekolah)</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Tautan Penting</h4>
+                    <ul>
+                        <li><a href="#">PPDB Online</a></li>
+                        <li><a href="#">Visi & Misi</a></li>
+                        <li><a href="#">Struktur Organisasi</a></li>
+                        <li><a href="#">Peta Lokasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 SMKN 3 Buton. Dibuat dengan Semangat Kejuruan.
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        window.addEventListener('scroll', function() {
+            const parallax = document.querySelector('.parallax');
+            let scrollPosition = window.pageYOffset;
+            // Kecepatan paralaks 0.5
+            parallax.style.backgroundPositionY = scrollPosition * 0.5 + 'px';
+        });
+    </script>
+</body>
+</html>

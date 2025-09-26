@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMKN 3 BUTON | Sekolah Kejuruan Masa Depan</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        .galeri-preview {
+            padding: 50px 0;
+            background-color: #f4f4f4; /* Background ringan agar menonjol dari Hero */
+        }
+        .galeri-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            margin-top: 30px;
+        }
+        .galeri-item {
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        .galeri-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+        .galeri-item img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                 <img src="logo.png" alt="Logo SMKN 3 BUTON" class="school-logo">
+                <h1>SMKN 3 BUTON</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Beranda</a></li>
+                    <li><a href="profil_data.html" class="active">Profil</a></li>
+                    <li><a href="jurusan.html" clas="aktive">Jurusan</a></li>
+                    <li><a href="berita.html" clas="aktive">Berita</a></li>
+                    <li><a href="galeri.html" clas="aktive">Galery</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                    <li><a href="ppdb.html" class="cta-nav">PPDB 2025 <i class="fas fa-arrow-right"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="beranda" class="hero parallax">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h2>Mencetak Profesional, Menginspirasi Buton</h2>
+            <p>SMKN 3 Buton: Gerbang menuju karir yang kompeten dan mandiri.</p>
+            <a href="jurusan.html" class="btn-cta">Eksplorasi Program Studi</a>
+        </div>
+    </section>
+
+    <section id="galeri-preview" class="galeri-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2><span>Aktivitas</span> Kami</h2> 
+                <p>Jelajahi momen-momen terbaik kegiatan belajar mengajar dan ekstrakurikuler SMKN 3 Buton.</p> 
+            </div>
+            
+            <div class="galeri-grid">
+                <a href="galeri.html#foto1" class="galeri-item">
+                    <img src="galeri-thumb-1.jpg" alt="Aktivitas September 2025">
+                </a>
+                
+                <a href="galeri.html#foto2" class="galeri-item">
+                    <img src="galeri-thumb-2.jpg" alt="Aktivitas Upacara Bendera">
+                </a>
+                
+                <a href="galeri.html#foto3" class="galeri-item">
+                    <img src="galeri-thumb-3.jpg" alt="Aktivitas Praktik Lapangan">
+                </a>
+                
+                <a href="galeri.html#foto4" class="galeri-item">
+                    <img src="galeri-thumb-4.jpg" alt="Aktivitas Lomba Sekolah">
+                </a>
+
+                </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="galeri.html" class="btn-cta secondary-cta">Lihat Galeri Foto Lengkap <i class="fas fa-camera"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="profil" class="sambutan">
+        <div class="container">
+            <div class="section-header">
+                <h2><span>Sambutan</span> Kepala Sekolah</h2>
+            </div>
+            <div class="sambutan-content">
+                <div class="sambutan-teks">
+                    <h3>Visi Kami: Generasi Kejuruan Unggul</h3>
+                    <p class="quote">"Transformasi digital dan kebutuhan industri menuntut kita untuk adaptif. Kami bukan hanya mendidik, tetapi juga mencetak **inovator** dan **pemimpin** muda. Selamat bergabung dalam perjalanan menuju sukses."</p>
+                    <p class="nama-kepsek">Marwan Subrata, S.Pd, - Kepala Sekolah</p>
+                    <a href="visimisi.html" class="btn-secondary">Profil Sekolah Lengkap</a>
+                </div>
+                <img src="foto-kepsek.jpg" alt="Kepala Sekolah" class="kepsek-foto">
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="statistik">
+        <div class="container">
+            <div class="stat-item">
+                <i class="fas fa-users"></i>
+                <span class="number">55+</span>
+                <p>Siswa Aktif</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <span class="number">17+</span>
+                <p>Tenaga Pendidik</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-award"></i>
+                <span class="number">B</span>
+                <p>Akreditasi</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span class="number">2ha</span>
+                <p>Luas Kampus</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="berita" class="posts">
+        <div class="container">
+            <div class="section-header">
+                <h2><span>Aktivitas</span> dan Berita Terbaru</h2>
+            </div>
+            <div class="post-grid">
+                <div class="post-card">
+                    <img src="news1.jpg" alt="Berita 1">
+                    <div class="post-info">
+                        <span class="date"><i class="far fa-calendar-alt"></i> 20 Sep 2025</span>
+                        <h4>Kunjungan Industri Jurusan TKJ ke Telkom</h4>
+                        <a href="#">Baca Selengkapnya <i class="fas fa-long-arrow-alt-right"></i></a>
+                    </div>
+                </div>
+                <div class="post-card">
+                    <img src="news2.jpg" alt="Berita 2">
+                    <div class="post-info">
+                        <span class="date"><i class="far fa-calendar-alt"></i> 15 Sep 2025</span>
+                        <h4>Juara Lomba Kompetensi Siswa (LKS) Tingkat Kab. Buton</h4>
+                        <a href="#">Baca Selengkapnya <i class="fas fa-long-arrow-alt-right"></i></a>
+                    </div>
+                </div>
+                <div class="post-card">
+                    <img src="news3.jpg" alt="Berita 3">
+                    <div class="post-info">
+                        <span class="date"><i class="far fa-calendar-alt"></i> 01 Sep 2025</span>
+                        <h4>Upacara Peringatan Hari Kemerdekaan di SMKN 3 Buton</h4>
+                        <a href="#">Baca Selengkapnya <i class="fas fa-long-arrow-alt-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                 <a href="#" class="btn-secondary">Lihat Semua Berita</a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="kontak">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>SMKN 3 BUTON</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Jln. Kutilang No. 14, Mulya Jaya, Lasalimu Selatan, Buton.</p>
+                    <p><i class="fas fa-envelope"></i> info@smkn3buton.sch.id</p>
+                    <p><i class="fas fa-phone"></i> (Nomor Telepon Sekolah)</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Tautan Penting</h4>
+                    <ul>
+                        <li><a href="ppdb.html">PPDB Online</a></li>
+                        <li><a href="visimisi.html">Visi & Misi</a></li>
+                        <li><a href="struktur.html">Struktur Organisasi</a></li>
+                        <li><a href="peta.html">Peta Lokasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 SMKN 3 Buton. Dibuat dengan Semangat Kejuruan.
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        window.addEventListener('scroll', function() {
+            const parallax = document.querySelector('.parallax');
+            let scrollPosition = window.pageYOffset;
+            // Kecepatan paralaks 0.5
+            if (parallax) {
+                parallax.style.backgroundPositionY = scrollPosition * 0.5 + 'px';
+            }
+        });
+    </script>
+</body>
+</html>

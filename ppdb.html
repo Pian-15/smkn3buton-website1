@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMKN 3 BUTON | PPDB 2025</title> 
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <style>
+        .ppdb-section {
+            padding: 60px 0;
+            background-color: #f4f4f4;
+        }
+
+        .cta-big {
+            text-align: center;
+            padding: 30px;
+            background-color: var(--soft-gold);
+            border-radius: 12px;
+            margin-bottom: 40px;
+            color: var(--navy-blue);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+        .cta-big h3 {
+            margin-top: 0;
+            font-size: 2em;
+            font-weight: 800;
+        }
+        .cta-big .btn-cta {
+            display: inline-block;
+            margin-top: 15px;
+            background-color: var(--navy-blue);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+        .cta-big .btn-cta:hover {
+            background-color: #05263d;
+        }
+
+        /* AKORDEON STYLE */
+        .accordion {
+            margin-top: 30px;
+        }
+        .accordion-item {
+            border: 1px solid #ddd;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: white;
+        }
+        .accordion-header {
+            background-color: var(--navy-blue);
+            color: white;
+            padding: 15px 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            font-size: 1.1em;
+            transition: background-color 0.3s;
+        }
+        .accordion-header:hover {
+            background-color: #05263d;
+        }
+        .accordion-header i {
+            transition: transform 0.3s;
+        }
+        .accordion-content {
+            padding: 20px;
+            border-top: 1px solid #eee;
+            display: none; /* Default tersembunyi */
+        }
+        .accordion-content.active {
+            display: block;
+        }
+        .accordion-header.active i {
+            transform: rotate(180deg);
+        }
+
+        .accordion-content ul {
+            padding-left: 20px;
+            margin-bottom: 0;
+        }
+        .accordion-content li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+        .accordion-content h4 {
+            color: var(--soft-gold);
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="logo_smkn3buton.png" alt="Logo SMKN 3 BUTON" class="school-logo">
+                <h1>SMKN 3 BUTON</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="profil_data.html">Profil</a></li> 
+                    <li><a href="index.html#jurusan">Jurusan</a></li>
+                    <li><a href="berita.html">Berita</a></li>
+                    <li><a href="galeri.html">Galeri</a></li>
+                    <li><a href="index.html#kontak">Kontak</a></li>
+                    <li><a href="ppdb.html" class="cta-nav active">PPDB 2025 <i class="fas fa-arrow-right"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <section id="ppdb" class="ppdb-section">
+        <div class="container">
+            
+            <div class="section-header">
+                <h2><span>PPDB</span> Online 2025/2026</h2> 
+                <p>Bersiaplah menjadi bagian dari keluarga besar SMKN 3 Buton, mencetak generasi unggul, kompeten, dan berkarakter.</p> 
+            </div>
+            
+            <div class="cta-big">
+                <h3>PENDAFTARAN TELAH DIBUKA!</h3>
+                <p>Gelombang 1: 15 Mei - 15 Juni 2025</p>
+                <a href="https://ppdb.smkn3buton.sch.id" target="_blank" class="btn-cta">
+                    <i class="fas fa-edit"></i> Daftar Sekarang
+                </a>
+            </div>
+
+            <div class="accordion">
+                
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(1)">
+                        1. Persyaratan Umum dan Khusus
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content" id="content-1">
+                        <h4>Persyaratan Umum:</h4>
+                        <ul>
+                            <li>Lulusan SMP/sederajat tahun 2023, 2024, dan 2025.</li>
+                            <li>Memiliki Ijazah/Surat Keterangan Lulus.</li>
+                            <li>Usia maksimal 21 tahun pada tanggal 1 Juli 2025.</li>
+                            <li>Tidak terlibat penyalahgunaan narkoba dan tidak bertato/bertindik (bagi laki-laki).</li>
+                            <li>Mengisi formulir pendaftaran online dengan lengkap dan benar.</li>
+                        </ul>
+
+                        <h4>Persyaratan Khusus (Khusus Kompetensi Keahlian):</h4>
+                        <ul>
+                            <li>**Budidaya Perikanan:** Tidak buta warna (parsial/total) dan sehat jasmani.</li>
+                            <li>**Agribisnis Ternak Unggas:** Tidak memiliki riwayat alergi berat terhadap hewan ternak.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(2)">
+                        2. Alur Pendaftaran PPDB 2025
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content" id="content-2">
+                        <ol>
+                            <li>**Pendaftaran Online:** Calon siswa membuat akun dan mengisi data diri di portal PPDB online.</li>
+                            <li>**Unggah Berkas:** Unggah semua dokumen persyaratan (scan/foto jelas) ke sistem.</li>
+                            <li>**Verifikasi:** Petugas PPDB memverifikasi kelengkapan dan keabsahan berkas yang diunggah.</li>
+                            <li>**Tes Minat dan Bakat:** Calon siswa mengikuti tes tertulis dan wawancara sesuai jadwal.</li>
+                            <li>**Pengumuman:** Pengumuman kelulusan berdasarkan nilai rapor dan hasil tes.</li>
+                            <li>**Daftar Ulang:** Calon siswa yang lulus wajib datang ke sekolah untuk melengkapi berkas fisik.</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(3)">
+                        3. Jadwal Penting PPDB 2025
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content" id="content-3">
+                        <p>Jadwal berikut adalah estimasi dan dapat berubah sewaktu-waktu:</p>
+                        <ul>
+                            <li>**Pendaftaran Online:** 15 Mei - 15 Juni 2025</li>
+                            <li>**Batas Akhir Unggah Berkas:** 16 Juni 2025</li>
+                            <li>**Tes Minat & Bakat:** 20 - 22 Juni 2025</li>
+                            <li>**Pengumuman Kelulusan:** 28 Juni 2025</li>
+                            <li>**Daftar Ulang:** 1 - 5 Juli 2025</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(4)">
+                        4. Informasi Kontak Panitia PPDB
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content" id="content-4">
+                        <p>Jika Anda mengalami kesulitan atau memiliki pertanyaan, silakan hubungi kontak di bawah ini pada jam kerja (08.00 - 15.00 WITA):</p>
+                        <ul>
+                            <li>**Nomor Hotline 1 (Ahmad Fadli):** 0853-4075-6306</li>
+                            <li>**Nomor Hotline 2 (Della):** 0853-9493-5365</li>
+                            <li>**Email Resmi PPDB:** smkn3buton@gmail.com</li>
+                            <li>**Alamat Sekolah:** Jln. Kutilang No. 14, Mulya Jaya, Lasalimu Selatan, Buton.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+            </div>
+    </section>
+    
+    <footer id="kontak">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>SMKN 3 BUTON</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Jln. Kutilang No. 14, Mulya Jaya, Lasalimu Selatan, Buton.</p>
+                    <p><i class="fas fa-envelope"></i> info@smkn3buton.sch.id</p>
+                    <p><i class="fas fa-phone"></i> (Nomor Telepon Sekolah)</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Tautan Penting</h4>
+                    <ul>
+                        <li><a href="ppdb.html">PPDB Online</a></li>
+                        <li><a href="visimisi.html">Visi & Misi</a></li>
+                        <li><a href="struktur.html">Struktur Organisasi</a></li>
+                        <li><a href="peta.html">Peta Lokasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 SMKN 3 Buton. Dibuat dengan Semangat Kejuruan.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleAccordion(id) {
+            const content = document.getElementById(`content-${id}`);
+            const header = content.previousElementSibling;
+            
+            // Tutup semua konten selain yang diklik
+            document.querySelectorAll('.accordion-content').forEach(item => {
+                if (item.id !== `content-${id}`) {
+                    item.classList.remove('active');
+                    item.previousElementSibling.classList.remove('active');
+                }
+            });
+
+            // Toggle konten yang diklik
+            content.classList.toggle('active');
+            header.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
